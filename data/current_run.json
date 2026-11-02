@@ -17,7 +17,7 @@
         "price_usd_per_hour": null
       }
     },
-    "scraped_at": "2026-10-26T02:11:50.842440+00:00"
+    "scraped_at": "2026-11-02T03:14:34.800014+00:00"
   },
   {
     "site_id": "verda",
@@ -37,7 +37,7 @@
         "price_usd_per_hour": null
       }
     },
-    "scraped_at": "2026-10-26T02:11:55.805712+00:00"
+    "scraped_at": "2026-11-02T03:14:40.076982+00:00"
   },
   {
     "site_id": "runpod",
@@ -57,7 +57,7 @@
         "price_usd_per_hour": null
       }
     },
-    "scraped_at": "2026-10-26T02:12:00.402160+00:00"
+    "scraped_at": "2026-11-02T03:14:44.828946+00:00"
   },
   {
     "site_id": "together",
@@ -77,7 +77,7 @@
         "price_usd_per_hour": null
       }
     },
-    "scraped_at": "2026-10-26T02:12:05.273330+00:00"
+    "scraped_at": "2026-11-02T03:14:49.495181+00:00"
   },
   {
     "site_id": "nebius",
@@ -97,7 +97,7 @@
         "price_usd_per_hour": null
       }
     },
-    "scraped_at": "2026-10-26T02:12:10.596389+00:00"
+    "scraped_at": "2026-11-02T03:14:54.893583+00:00"
   },
   {
     "site_id": "lambda",
@@ -117,7 +117,7 @@
         "price_usd_per_hour": null
       }
     },
-    "scraped_at": "2026-10-26T02:12:15.637195+00:00"
+    "scraped_at": "2026-11-02T03:14:59.276080+00:00"
   },
   {
     "site_id": "spheron",
@@ -137,7 +137,7 @@
         "price_usd_per_hour": null
       }
     },
-    "scraped_at": "2026-10-26T02:12:26.828485+00:00"
+    "scraped_at": "2026-11-02T03:15:10.262067+00:00"
   },
   {
     "site_id": "e2e",
@@ -157,6 +157,6 @@
         "price_usd_per_hour": null
       }
     },
-    "scraped_at": "2026-10-26T02:12:33.124062+00:00"
+    "scraped_at": "2026-11-02T03:15:16.192720+00:00"
   }
 ]
